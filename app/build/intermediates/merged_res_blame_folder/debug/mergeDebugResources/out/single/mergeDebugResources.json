@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.lokalapp-debug-67:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.lokalapp-main-69:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.lokalapp-debug-67:/drawable_ic_launcher.xml.flat",
+        "source": "com.example.lokalapp-main-69:/drawable/ic_launcher.xml"
+    }
+]
